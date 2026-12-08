@@ -58,7 +58,10 @@ def format_tasks(tasks: list[dict[str, Any]]) -> str:
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Manage a simple task list")
+    parser = argparse.ArgumentParser(
+        description="Manage a simple task list",
+        epilog="Examples: add 'Learn Git'; list; complete 1",
+    )
     commands = parser.add_subparsers(dest="command", required=True)
     add_parser = commands.add_parser("add", help="Add a new task")
     add_parser.add_argument("title", help="Task description")

@@ -55,3 +55,14 @@ This repository contains multiple meaningful commits rather than a single upload
 ## License
 
 MIT License. See [LICENSE](LICENSE).
+
+## Example session
+
+```text
+$ python -m src.task_tracker add "Learn Git"
+Added task 1: Learn Git
+$ python -m src.task_tracker list
+1. [ ] Learn Git
+$ python -m src.task_tracker complete 1
+Completed task 1
+```
